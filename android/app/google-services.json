@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1061474911938",
+    "project_id": "land-about",
+    "storage_bucket": "land-about.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061474911938:android:2ea292a48a7fd0640fdd5b",
+        "android_client_info": {
+          "package_name": "com.example.landabout"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1061474911938-pshucqiv2mtre4knmisd28tt06rc7e6n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJAOHOXWuXoHT5fPaNJdpVUJ9YG1pmyM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1061474911938-pshucqiv2mtre4knmisd28tt06rc7e6n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

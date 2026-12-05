@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">1061474911938-pshucqiv2mtre4knmisd28tt06rc7e6n.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">1061474911938</string>
+    <string name="google_api_key" translatable="false">AIzaSyAJAOHOXWuXoHT5fPaNJdpVUJ9YG1pmyM4</string>
+    <string name="google_app_id" translatable="false">1:1061474911938:android:2ea292a48a7fd0640fdd5b</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAJAOHOXWuXoHT5fPaNJdpVUJ9YG1pmyM4</string>
+    <string name="google_storage_bucket" translatable="false">land-about.appspot.com</string>
+    <string name="project_id" translatable="false">land-about</string>
+</resources>

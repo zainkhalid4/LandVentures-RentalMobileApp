@@ -1,0 +1,1 @@
+ C:\\fyp\\Land_Ventures\\.dart_tool\\flutter_build\\1ae27238a4f7164ae082edcb320d356f\\native_assets.yaml: 
